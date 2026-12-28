@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.quartrader.openingrecall",
+      "sha256_cert_fingerprints": [
+        "A8:AB:20:DA:60:EE:48:8E:23:CE:36:EA:22:9C:BA:2D:68:D5:B4:9A:C4:A9:14:05:7B:0B:F1:46:0D:66:A0:C3"
+      ]
+    }
+  }
+]
