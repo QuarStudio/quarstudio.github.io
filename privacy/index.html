@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · myChessApp</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #0A120F; color: #E9E4D8; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+         display: flex; justify-content: center; padding: 32px 18px 60px; }
+  main { width: 100%; max-width: 720px; display: flex; flex-direction: column; gap: 14px; }
+  .mark { font-size: 40px; line-height: 1; color: #4CC38A; }
+  h1 { margin: 0; font-size: 28px; color: #F7F5EF; }
+  h2 { margin: 18px 0 0; font-size: 19px; color: #F7F5EF; }
+  p, li { color: #CDC9BE; margin: 0; }
+  ul { margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 6px; }
+  b { color: #F7F5EF; }
+  a { color: #4CC38A; }
+  .small { font-size: 14px; color: #A3A094; }
+  .card { background: #121C17; border: 1px solid rgba(232,225,213,0.10); border-radius: 18px; padding: 18px; display: flex; flex-direction: column; gap: 12px; }
+  label { font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: #A3A094; display: flex; flex-direction: column; gap: 6px; }
+  input, textarea { font: inherit; color: #F7F5EF; background: #0E1713; border: 1px solid rgba(232,225,213,0.16); border-radius: 12px; padding: 12px; text-transform: none; letter-spacing: 0; }
+  textarea { min-height: 140px; resize: vertical; }
+  button { appearance: none; border: 0; border-radius: 14px; padding: 14px 16px; font: 600 16px/1 inherit; font-family: inherit; cursor: pointer; background: #4CC38A; color: #04120B; }
+  button:disabled { opacity: .6; cursor: default; }
+  .trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  .ok { color: #45C29A; } .bad { color: #EF7B72; }
+</style>
+</head>
+<body>
+<main>
+  <div class="mark" aria-hidden="true">&#9822;</div>
+  <h1>Privacy policy</h1>
+  <p class="small">myChessApp by MiXaQ - QuarStudios · Last updated 29 December 2026</p>
+
+  <p>myChessApp is a chess training app. This page explains what it keeps, what leaves your phone, and why. In short: most of what you do stays on your phone, nothing is sold, and there are no ads or tracking.</p>
+
+  <h2>What stays on your phone</h2>
+  <ul>
+    <li>Your repertoires, training progress, games, reviews, books (PDF files you add), notes and settings.</li>
+    <li>The chess engine (Stockfish) runs on your phone. Positions you analyse with it do not leave your phone.</li>
+    <li>Pictures you choose to scan a position, and reminders the app shows, stay on your phone.</li>
+    <li>If you choose a save folder, the app writes a backup copy there. That folder is yours; we cannot see it.</li>
+  </ul>
+
+  <h2>What leaves your phone, and why</h2>
+  <ul>
+    <li><b>Invite code.</b> To use the app's online features you enter an invite code. With it the app sends a random ID it made for your phone (not your phone's serial number or any name), so one code works on at most two phones.</li>
+    <li><b>Explanations (AI).</b> When you ask for an explanation, the app sends the position, the moves, the engine's facts and your question through our server to OpenAI, which writes the answer. Our OpenAI account does not share data for training. OpenAI may keep requests for a limited time to prevent abuse, as its policy describes. Please don't type personal details into questions.</li>
+    <li><b>Lichess and Chess.com.</b> If you link a Lichess or Chess.com username, the app downloads that player's public games from them. Positions sent to the Lichess opening explorer, endgame tablebase and cloud analysis go to Lichess (through our server).</li>
+    <li><b>Fair use limits.</b> To stop abuse, our server counts requests per invite code each day and per internet address each hour. These counts are deleted after about three days.</li>
+    <li><b>Account and sync (optional).</b> If you create an account (email and password) or join as a guest, your account and the data you choose to sync (repertoires, training progress, games and settings) are kept on our database at Supabase. Passwords are stored by Supabase in a protected form; we never see them.</li>
+    <li><b>Classroom (optional).</b> Classes you create or join keep the class name, members' display names, assignments, submissions, feedback and the shared live board.</li>
+    <li><b>App updates.</b> The app downloads its updates from Expo (expo.dev), which, like any website, sees the request your phone makes.</li>
+    <li><b>Downloads.</b> The engine's network file and similar files are downloaded from their public sources (such as GitHub).</li>
+  </ul>
+
+  <h2>What we never do</h2>
+  <ul>
+    <li>No ads, no tracking, no analytics, and no selling or renting your data.</li>
+    <li>No access to your contacts, location or other apps.</li>
+  </ul>
+
+  <h2>Your choices</h2>
+  <ul>
+    <li>You can use the app without an account.</li>
+    <li><b>Delete your account:</b> in the app, Settings → Sync → Delete my account removes your account and everything kept with it on our database (synced data, classes you own with their members, assignments and submissions).</li>
+    <li>Deleting the app removes everything kept on your phone (your save-folder copy stays where you put it).</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>myChessApp is not meant for children under 13 without a parent or teacher. In a class, a teacher invites the students.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version is posted on this page with a new date.</p>
+
+  <h2 id="contact">Contact</h2>
+  <div class="card">
+    <p>Questions, a request about your data, or feedback: write to us here. We answer by email if you leave one.</p>
+    <form id="form" novalidate>
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <label>Your name (optional)<input name="name" maxlength="100" autocomplete="name"></label>
+        <label>Your email (optional, for an answer)<input name="email" type="email" maxlength="200" autocomplete="email"></label>
+        <label>Message<textarea name="message" maxlength="5000" required></textarea></label>
+        <div class="trap" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+        <button type="submit" id="send">Send</button>
+        <p class="small" id="status" role="status"></p>
+      </div>
+    </form>
+  </div>
+</main>
+<script>
+  const SERVER = 'https://gljroxgjdazkqaolnrhi.supabase.co/functions/v1/proxy/contact';
+  const form = document.getElementById('form'), status = document.getElementById('status'), send = document.getElementById('send');
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const data = Object.fromEntries(new FormData(form).entries());
+    if (!String(data.message || '').trim()) { status.className = 'small bad'; status.textContent = 'Please write a message.'; return; }
+    send.disabled = true; status.className = 'small'; status.textContent = 'Sending…';
+    try {
+      const r = await fetch(SERVER, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...data, from: 'website' }) });
+      const j = await r.json().catch(() => ({}));
+      if (r.ok) { form.reset(); status.className = 'small ok'; status.textContent = 'Thank you, your message was sent.'; }
+      else { status.className = 'small bad'; status.textContent = j.error || 'The message could not be sent. Try again later.'; }
+    } catch { status.className = 'small bad'; status.textContent = 'No connection. Try again later.'; }
+    send.disabled = false;
+  });
+</script>
+</body>
+</html>
